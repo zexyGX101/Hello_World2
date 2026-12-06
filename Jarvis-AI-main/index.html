@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07111d">
+  <title>JARVIS — Your AI Companion</title>
+  <link rel="icon" href="avatar.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#"><span class="brand-mark">J</span><span>JARVIS<small>PERSONAL AI COMPANION</small></span></a>
+      <div class="status"><span class="status-dot"></span><span id="connectionStatus">LOCAL MODE</span></div>
+    </header>
+
+    <main class="layout">
+      <section class="hero">
+        <div class="orb-wrap">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="orb-core"><div class="orb-inner"><span>J</span></div></div>
+          <div class="orb-scan"></div>
+        </div>
+        <p class="eyebrow">YOUR VOICE. YOUR RULES.</p>
+        <h1>Hey there, <span>Boss.</span></h1>
+        <p class="hero-sub">Ask me anything. I can be helpful, hilarious, or just a little savage.</p>
+      </section>
+
+      <section class="assistant-panel">
+        <div class="mode-header">
+          <div><p class="eyebrow">CHOOSE MY PERSONALITY</p><h2>How should I talk?</h2></div>
+          <span class="mode-hint">Switch anytime</span>
+        </div>
+        <div class="mode-grid" role="group" aria-label="Assistant personality">
+          <button class="mode-card active" data-mode="jarvis" type="button">
+            <span class="mode-icon">◈</span><span class="mode-name">Classic JARVIS</span><span class="mode-desc">Smart, calm & helpful</span>
+          </button>
+          <button class="mode-card" data-mode="jokes" type="button">
+            <span class="mode-icon">☻</span><span class="mode-name">Joke Buddy</span><span class="mode-desc">Fun, silly & playful</span>
+          </button>
+          <button class="mode-card" data-mode="roast" type="button">
+            <span class="mode-icon">🔥</span><span class="mode-name">Roast Mode</span><span class="mode-desc">Friendly savage energy</span>
+          </button>
+        </div>
+
+        <div class="chat-card">
+          <div class="chat-top"><div><span class="live-dot"></span><strong>Conversation</strong><small id="modeLabel">CLASSIC JARVIS</small></div><button id="clearChat" class="text-button" type="button">Clear chat</button></div>
+          <div id="chatLog" class="chat-log" aria-live="polite">
+            <div class="message assistant"><div class="avatar">J</div><div class="bubble"><span class="speaker">JARVIS</span><p>Hello, Boss. I'm ready when you are. Ask me a question, tell me a joke, or give me a command.</p></div></div>
+          </div>
+          <div class="suggestions">
+            <button type="button" data-prompt="Tell me a really funny joke">😂 Tell me a joke</button>
+            <button type="button" data-prompt="Explain black holes like I'm 10">🪐 Teach me something</button>
+            <button type="button" data-prompt="Give me a friendly roast">🔥 Roast me</button>
+          </div>
+          <form id="chatForm" class="composer">
+            <button id="micButton" class="mic-button" type="button" title="Speak to JARVIS" aria-label="Speak"><span>🎙</span></button>
+            <input id="userInput" type="text" placeholder="Ask me anything..." autocomplete="off" maxlength="1000" aria-label="Your message">
+            <button class="send-button" type="submit">Send <span>➤</span></button>
+          </form>
+          <div class="footnote"><span id="voiceStatus">Enter a message or tap the mic to speak.</span><label class="speak-toggle"><input id="speakToggle" type="checkbox" checked> Speak replies</label></div>
+        </div>
+        <p class="privacy-note">Friendly by design. Roast mode keeps it playful — never hateful or cruel.</p>
+      </section>
+    </main>
+    <footer>JARVIS • Built to make learning and chatting more fun</footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
